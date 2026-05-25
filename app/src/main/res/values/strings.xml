@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Банковское приложение</string>
+    <string name="bankname">Банковское приложение</string>
+    <string name="phonenumber">Номер телефона</string>
+    <string name="password">Пароль</string>
+    <string name="login">Войти</string>
+
+    <string-array name="currencies_array">
+        <item>RUB - Российский рубль</item>
+        <item>USD - Доллар США</item>
+        <item>EUR - Евро</item>
+        <item>CNY - Китайский юань</item>
+    </string-array>
+</resources>
